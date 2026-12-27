@@ -7,7 +7,7 @@ name = "LazyLibrarian"
 description.en = "Follow authors and grab metadata for all your digital reading needs"
 description.fr = "Suivez vos auteurs préférés et récupérez les métadonnées pour tous vos besoins en matière de lecture numérique"
 
-version = "2026.12.20~ynh1"
+version = "2026.12.27~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://gitlab.com/LazyLibrarian/LazyLibrarian/-/archive/05e43927ff5095eccbe82898783e59b0f92a295e/LazyLibrarian-05e43927ff5095eccbe82898783e59b0f92a295e.tar.bz2"
-    sha256 = "30df2e2bceed9f44aa62b58016826c8f2f3fb2bf3b33438f78950e42d24f2317"
+    url = "https://gitlab.com/LazyLibrarian/LazyLibrarian/-/archive/3d67d8681d8a1f996e381a8a98abb923d4a6f202/LazyLibrarian-3d67d8681d8a1f996e381a8a98abb923d4a6f202.tar.bz2"
+    sha256 = "0acbf7d58fb2b52e747fd32f14c045942eae9bb301f84ba14bf215c328aac17d"
 
     autoupdate.strategy = "latest_gitlab_commit"
 
